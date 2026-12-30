@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//invitation//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alexandra-konstantin@invitation
+DTSTAMP:20261230T133716Z
+DTSTART:20270522T123000Z
+DTEND:20270522T195900Z
+SUMMARY:Свадьба Саши и Кости
+LOCATION:Тбилиси\, старый город\, улица Бетлеми
+GEO:41.6886;44.8055
+URL:https://arhipilyhin9-cmd.github.io/invitations/alexandra-konstantin/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Свадьба Саши и Кости
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
