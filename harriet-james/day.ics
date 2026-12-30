@@ -4,11 +4,18 @@ PRODID:-//invitation//EN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:harriet-james@invitation
-DTSTAMP:20261230T133716Z
-DTSTART:20271016T200000Z
+DTSTAMP:20261230T154222Z
+DTSTART:20271016T193000Z
 DTEND:20271017T033000Z
 SUMMARY:Harriet & James\, wedding
-LOCATION:Sorrel Hill Road\, Rhinebeck\, New York 12572
+LOCATION:Sorrel Hill Farm\, Sorrel Hill Road\, Rhinebeck\, New York 12572
+DESCRIPTION:3:30 pm Come early\n4 pm The ceremony\n5 pm Drinks by the pon
+ d\n6:30 pm Dinner at the long table\nhttps://www.google.com/maps/dir/?ap
+ i=1&destination=41.9466%2C-73.8893\nhttps://arhipilyhin9-cmd.github.io/i
+ nvitations/harriet-james/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sorrel Hill Road, Rhineb
+ eck, New York 12572";X-APPLE-RADIUS=100;X-TITLE="Sorrel Hill Farm":geo:4
+ 1.9466,-73.8893
 GEO:41.9466;-73.8893
 URL:https://arhipilyhin9-cmd.github.io/invitations/harriet-james/
 BEGIN:VALARM

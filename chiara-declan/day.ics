@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//invitation//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chiara-declan@invitation
+DTSTAMP:20261230T154222Z
+DTSTART:20270814T133000Z
+DTEND:20270815T000000Z
+SUMMARY:Chiara & Declan\, wedding
+LOCATION:53.3957\, -9.9189 (The Boat House\, End of the pier road\, near 
+ Roundstone\, Connemara\, Co. Galway\, Ireland)
+DESCRIPTION:2:30 pm Come along\n3 pm We get married\n5 pm Food\n1 am The 
+ minibus goes\nhttps://www.google.com/maps/dir/?api=1&destination=53.3957
+ %2C-9.9189\nhttps://arhipilyhin9-cmd.github.io/invitations/chiara-declan
+ /
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="End of the pier road, ne
+ ar Roundstone, Connemara, Co. Galway, Ireland";X-APPLE-RADIUS=100;X-TITL
+ E="The Boat House":geo:53.3957,-9.9189
+GEO:53.3957;-9.9189
+URL:https://arhipilyhin9-cmd.github.io/invitations/chiara-declan/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chiara & Declan\, wedding
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

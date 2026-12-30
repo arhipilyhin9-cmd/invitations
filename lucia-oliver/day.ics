@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//invitation//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lucia-oliver@invitation
+DTSTAMP:20261230T154222Z
+DTSTART:20270626T103000Z
+DTEND:20270626T215900Z
+SUMMARY:Lucía & Oliver\, wedding
+LOCATION:39.9223\, 3.8243 (Can Falcó\, Camí des Far\, Ciutadella de Men
+ orca)
+DESCRIPTION:12:30 Something cold\n13:00 The ceremony\n14:00 Lunch\n18:30 
+ Swim\nhttps://www.google.com/maps/dir/?api=1&destination=39.9223%2C3.824
+ 3\nhttps://arhipilyhin9-cmd.github.io/invitations/lucia-oliver/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Camí des Far, Ciutadell
+ a de Menorca";X-APPLE-RADIUS=100;X-TITLE="Can Falcó":geo:39.9223,3.8243
+GEO:39.9223;3.8243
+URL:https://arhipilyhin9-cmd.github.io/invitations/lucia-oliver/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucía & Oliver\, wedding
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

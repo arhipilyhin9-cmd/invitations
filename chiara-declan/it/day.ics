@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//invitation//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chiara-declan@invitation
+DTSTAMP:20261230T154222Z
+DTSTART:20270814T133000Z
+DTEND:20270815T000000Z
+SUMMARY:Chiara e Declan\, matrimonio
+LOCATION:53.3957\, -9.9189 (The Boat House\, In fondo alla strada del mol
+ o\, vicino a Roundstone\, Connemara\, contea di Galway\, Irlanda)
+DESCRIPTION:14:30 Arrivate\n15:00 Ci sposiamo\n17:00 Si mangia\n1:00 Part
+ e il minibus\nhttps://www.google.com/maps/dir/?api=1&destination=53.3957
+ %2C-9.9189\nhttps://arhipilyhin9-cmd.github.io/invitations/chiara-declan
+ /it/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="In fondo alla strada del
+  molo, vicino a Roundstone, Connemara, contea di Galway, Irlanda";X-APPL
+ E-RADIUS=100;X-TITLE="The Boat House":geo:53.3957,-9.9189
+GEO:53.3957;-9.9189
+URL:https://arhipilyhin9-cmd.github.io/invitations/chiara-declan/it/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chiara e Declan\, matrimonio
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
