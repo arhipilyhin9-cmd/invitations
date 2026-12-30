@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//invitation//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:harriet-james@invitation
+DTSTAMP:20261230T133716Z
+DTSTART:20271016T200000Z
+DTEND:20271017T033000Z
+SUMMARY:Harriet & James\, wedding
+LOCATION:Sorrel Hill Road\, Rhinebeck\, New York 12572
+GEO:41.9466;-73.8893
+URL:https://arhipilyhin9-cmd.github.io/invitations/harriet-james/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Harriet & James\, wedding
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
