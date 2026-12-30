@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//invitation//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alexandra-konstantin@invitation
+DTSTAMP:20261230T154221Z
+DTSTART:20270522T120000Z
+DTEND:20270522T195900Z
+SUMMARY:Alexandra & Konstantin\, wedding
+LOCATION:The courtyard on Betlemi Street\, Betlemi Street\, Old Tbilisi\,
+  Georgia
+DESCRIPTION:16:00 Meet in the courtyard\n16:30 We get married\n17:30 A wa
+ lk through the old town\n19:00 Supper\nhttps://yandex.ru/maps/?rtext=~41
+ .6886%2C44.8055&rtt=auto\nhttps://arhipilyhin9-cmd.github.io/invitations
+ /alexandra-konstantin/en/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Betlemi Street, Old Tbil
+ isi, Georgia";X-APPLE-RADIUS=100;X-TITLE="The courtyard on Betlemi Stree
+ t":geo:41.6886,44.8055
+GEO:41.6886;44.8055
+URL:https://arhipilyhin9-cmd.github.io/invitations/alexandra-konstantin/e
+ n/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Alexandra & Konstantin\, wedding
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

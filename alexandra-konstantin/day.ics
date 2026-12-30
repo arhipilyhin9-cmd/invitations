@@ -4,11 +4,19 @@ PRODID:-//invitation//EN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:alexandra-konstantin@invitation
-DTSTAMP:20261230T133716Z
-DTSTART:20270522T123000Z
+DTSTAMP:20261230T154221Z
+DTSTART:20270522T120000Z
 DTEND:20270522T195900Z
 SUMMARY:Свадьба Саши и Кости
-LOCATION:Тбилиси\, старый город\, улица Бетлеми
+LOCATION:Двор на улице Бетлеми\, Тбилиси\, ст
+ арый город\, улица Бетлеми
+DESCRIPTION:16:00 Собираемся во дворе\n16:30 Женим
+ ся\n17:30 Гуляем по старому городу\n19:00 Сто
+ л\nhttps://yandex.ru/maps/?rtext=~41.6886%2C44.8055&rtt=auto\nhttps://a
+ rhipilyhin9-cmd.github.io/invitations/alexandra-konstantin/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Тбилиси, стар
+ ый город, улица Бетлеми";X-APPLE-RADIUS=100;X-TITLE="
+ Двор на улице Бетлеми":geo:41.6886,44.8055
 GEO:41.6886;44.8055
 URL:https://arhipilyhin9-cmd.github.io/invitations/alexandra-konstantin/
 BEGIN:VALARM

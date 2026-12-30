@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//invitation//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vera-mihail@invitation
+DTSTAMP:20261230T154221Z
+DTSTART:20271218T120000Z
+DTEND:20271218T203000Z
+SUMMARY:Вера и Михаил\, свадьба
+LOCATION:61.0296\, 30.1223 (Дом на Вуоксе\, Приозерск
+ \, Ленинградское шоссе\, поворот у крепо
+ сти)
+DESCRIPTION:15:00 Собираемся\n15:30 Церемония\n16:30 
+ Гуляем по берегу\n18:00 Ужин\nhttps://yandex.ru/maps/?
+ rtext=~61.0296%2C30.1223&rtt=auto\nhttps://arhipilyhin9-cmd.github.io/in
+ vitations/vera-mihail/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Приозерск, Ле
+ нинградское шоссе, поворот у крепости";X
+ -APPLE-RADIUS=100;X-TITLE="Дом на Вуоксе":geo:61.0296,30.1223
+GEO:61.0296;30.1223
+URL:https://arhipilyhin9-cmd.github.io/invitations/vera-mihail/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Вера и Михаил\, свадьба
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

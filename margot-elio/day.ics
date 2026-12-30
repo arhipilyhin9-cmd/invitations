@@ -4,11 +4,18 @@ PRODID:-//invitation//EN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:margot-elio@invitation
-DTSTAMP:20261230T133716Z
-DTSTART:20270911T150000Z
+DTSTAMP:20261230T154222Z
+DTSTART:20270911T141500Z
 DTEND:20270911T215900Z
 SUMMARY:Margot & Elio\, wedding
-LOCATION:Contrada Fontanelle\, 72017 Ostuni
+LOCATION:Masseria Mezzaluce\, Contrada Fontanelle\, 72017 Ostuni
+DESCRIPTION:4:15 pm Bus from Ostuni\n5 pm The ceremony\n6:15 pm Aperitivo
+  in the garden\n7:30 pm Dinner outside\, one course too many\nhttps://ww
+ w.google.com/maps/dir/?api=1&destination=Ostuni%20BR%2C%20Italy\nhttps:/
+ /arhipilyhin9-cmd.github.io/invitations/margot-elio/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Contrada Fontanelle, 720
+ 17 Ostuni";X-APPLE-RADIUS=100;X-TITLE="Masseria Mezzaluce":geo:40.7296,1
+ 7.577
 GEO:40.7296;17.577
 URL:https://arhipilyhin9-cmd.github.io/invitations/margot-elio/
 BEGIN:VALARM
